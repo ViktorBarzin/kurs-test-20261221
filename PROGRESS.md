@@ -15,10 +15,12 @@
 | 10 | не е започнат | |
 | 11 | не е започнат | |
 
-Неуспешни опити: 3
+Неуспешни опити: 0
 
 Моето приложение: https://github.com/ViktorBarzin/kurs-test-20261221-app
 
 Адрес на живо:
 
 ## Молби за помощ
+
+- https://github.com/ViktorBarzin/kurs-test-20261221/issues/1
