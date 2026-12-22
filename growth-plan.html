@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Как расте "Рецептите на Мария"</title>
+<style>
+  body {
+    margin: 0;
+    padding: 24px 16px 48px;
+    background: #fdf3e1;
+    color: #5a3620;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 19px;
+    line-height: 1.5;
+  }
+  main { max-width: 920px; margin: 0 auto; }
+  h1 { color: #d9661f; font-size: 1.8rem; margin: 0 0 8px; }
+  h2 { font-size: 1.4rem; margin: 40px 0 4px; }
+  p { margin: 4px 0 12px; }
+  .card {
+    background: #fffaf1;
+    border: 2px solid #c9a27e;
+    border-radius: 12px;
+    padding: 12px;
+  }
+  svg { width: 100%; height: auto; display: block; }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 16px 0 0; padding: 0; list-style: none; }
+  .legend li { display: flex; align-items: center; gap: 8px; }
+  .dot { width: 18px; height: 18px; border-radius: 4px; display: inline-block; border: 2px solid #5a3620; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Как расте "Рецептите на Мария"</h1>
+  <p>Една и съща идея при 10, 1 000 и 1 000 000 души. С всеки размер се добавят още части.</p>
+
+  <ul class="legend">
+    <li><span class="dot" style="background:#ffe2c4"></span> web app: работи в браузъра на телефона</li>
+    <li><span class="dot" style="background:#d9ecd0"></span> proxy: пази копия наблизо</li>
+    <li><span class="dot" style="background:#d6e4f5"></span> web server: дава файловете</li>
+    <li><span class="dot" style="background:#eadcf5"></span> database: пази общите данни</li>
+  </ul>
+
+  <!-- ===================== 10 души ===================== -->
+  <h2>1. При 10 души: семейството</h2>
+  <p>Точно както е сега. GitHub ти дава proxy и web server безплатно. Няма database: любимите, бележките и новите рецепти стоят в браузъра на всеки телефон.</p>
+  <div class="card">
+  <svg viewBox="0 0 900 330" role="img" aria-label="Приложението при 10 души">
+    <defs>
+      <marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+        <path d="M0,0 L10,5 L0,10 z" fill="#5a3620"/>
+      </marker>
+    </defs>
+
+    <!-- телефони -->
+    <g font-size="17" text-anchor="middle" fill="#5a3620">
+      <rect x="30" y="40" width="190" height="250" rx="14" fill="#ffe2c4" stroke="#5a3620" stroke-width="2"/>
+      <text x="125" y="72" font-weight="bold" font-size="20">web app</text>
+      <text x="125" y="96">на всеки телефон</text>
+      <rect x="55" y="115" width="140" height="44" rx="8" fill="#fffaf1" stroke="#c9a27e" stroke-width="2"/>
+      <text x="125" y="143">Мария</text>
+      <rect x="55" y="167" width="140" height="44" rx="8" fill="#fffaf1" stroke="#c9a27e" stroke-width="2"/>
+      <text x="125" y="195">Сестрата</text>
+      <rect x="55" y="219" width="140" height="44" rx="8" fill="#fffaf1" stroke="#c9a27e" stroke-width="2"/>
+      <text x="125" y="247">Дъщерята</text>
+    </g>
+
+    <!-- proxy -->
+    <g font-size="17" text-anchor="middle" fill="#5a3620">
+      <rect x="330" y="105" width="210" height="120" rx="14" fill="#d9ecd0" stroke="#5a3620" stroke-width="2"/>
+      <text x="435" y="140" font-weight="bold" font-size="20">proxy</text>
+      <text x="435" y="166">на GitHub</text>
+      <text x="435" y="192">пази копие 10 минути</text>
+    </g>
+
+    <!-- web server -->
+    <g font-size="17" text-anchor="middle" fill="#5a3620">
+      <rect x="650" y="105" width="220" height="120" rx="14" fill="#d6e4f5" stroke="#5a3620" stroke-width="2"/>
+      <text x="760" y="140" font-weight="bold" font-size="20">web server</text>
+      <text x="760" y="166">GitHub Pages</text>
+      <text x="760" y="192">безплатно</text>
+    </g>
+
+    <line x1="222" y1="165" x2="326" y2="165" stroke="#5a3620" stroke-width="3" marker-end="url(#a1)"/>
+    <line x1="542" y1="165" x2="646" y2="165" stroke="#5a3620" stroke-width="3" marker-end="url(#a1)"/>
+
+    <text x="450" y="300" text-anchor="middle" font-size="17" fill="#5a3620">Няма database: данните са в браузъра на всеки телефон.</text>
+  </svg>
+  </div>
+
+  <!-- ===================== 1 000 души ===================== -->
+  <h2>2. При 1 000 души: цял клуб по готварство</h2>
+  <p>За рецептите нищо не се променя. Повечето хора искат едни и същи файлове, затова proxy отговаря от копието си. Database трябва само ако искаш хората да виждат общи рецепти и бележки. Тогава трябват и login, и server, който работи постоянно.</p>
+  <div class="card">
+  <svg viewBox="0 0 900 400" role="img" aria-label="Приложението при хиляда души">
+    <defs>
+      <marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+        <path d="M0,0 L10,5 L0,10 z" fill="#5a3620"/>
+      </marker>
+    </defs>
+
+    <!-- много телефони -->
+    <g font-size="17" text-anchor="middle" fill="#5a3620">
+      <rect x="30" y="40" width="190" height="250" rx="14" fill="#ffe2c4" stroke="#5a3620" stroke-width="2"/>
+      <text x="125" y="72" font-weight="bold" font-size="20">web app</text>
+      <text x="125" y="96">1 000 телефона</text>
+      <g fill="#fffaf1" stroke="#c9a27e" stroke-width="2">
+        <rect x="52" y="115" width="34" height="56" rx="6"/><rect x="94" y="115" width="34" height="56" rx="6"/><rect x="136" y="115" width="34" height="56" rx="6"/><rect x="178" y="115" width="24" height="56" rx="6"/>
+        <rect x="52" y="181" width="34" height="56" rx="6"/><rect x="94" y="181" width="34" height="56" rx="6"/><rect x="136" y="181" width="34" height="56" rx="6"/><rect x="178" y="181" width="24" height="56" rx="6"/>
+      </g>
+      <text x="125" y="268">всеки върши своята работа</text>
+    </g>
+
+    <!-- proxy -->
+    <g font-size="17" text-anchor="middle" fill="#5a3620">
+      <rect x="330" y="105" width="210" height="120" rx="14" fill="#d9ecd0" stroke="#5a3620" stroke-width="2"/>
+      <text x="435" y="140" font-weight="bold" font-size="20">proxy</text>
+      <text x="435" y="166">отговаря от cache</text>
+      <text x="435" y="192">на почти всички</text>
+    </g>
+
+    <!-- web server -->
+    <g font-size="17" text-anchor="middle" fill="#5a3620">
+      <rect x="650" y="105" width="220" height="120" rx="14" fill="#d6e4f5" stroke="#5a3620" stroke-width="2"/>
+      <text x="760" y="140" font-weight="bold" font-size="20">web server</text>
+      <text x="760" y="166">един стига</text>
+      <text x="760" y="192">почти не работи</text>
+    </g>
+
+    <!-- database (по желание) -->
+    <g font-size="17" text-anchor="middle" fill="#5a3620">
+      <rect x="650" y="275" width="220" height="110" rx="14" fill="#eadcf5" stroke="#5a3620" stroke-width="2" stroke-dasharray="8 6"/>
+      <text x="760" y="308" font-weight="bold" font-size="20">database</text>
+      <text x="760" y="334">само за общи рецепти</text>
+      <text x="760" y="358">и бележки (+ login)</text>
+    </g>
+
+    <line x1="222" y1="165" x2="326" y2="165" stroke="#5a3620" stroke-width="3" marker-end="url(#a2)"/>
+    <line x1="542" y1="165" x2="646" y2="165" stroke="#5a3620" stroke-width="3" marker-end="url(#a2)"/>
+    <line x1="760" y1="227" x2="760" y2="271" stroke="#5a3620" stroke-width="3" stroke-dasharray="6 5" marker-end="url(#a2)"/>
+
+    <text x="30" y="340" font-size="17" fill="#5a3620">Пунктир = по желание.</text>
+    <text x="30" y="366" font-size="17" fill="#5a3620">Днес не ти трябва.</text>
+  </svg>
+  </div>
+
+  <!-- ===================== 1 000 000 души ===================== -->
+  <h2>3. При 1 000 000 души: цяла държава</h2>
+  <p>Proxy има в много градове, за да получава всеки копие отблизо. Зад тях стоят много компютри с web server. Ако има общи данни, главната database приема новите, а копията ѝ помагат при четене.</p>
+  <div class="card">
+  <svg viewBox="0 0 900 520" role="img" aria-label="Приложението при милион души">
+    <defs>
+      <marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+        <path d="M0,0 L10,5 L0,10 z" fill="#5a3620"/>
+      </marker>
+    </defs>
+
+    <!-- телефони по градове -->
+    <g font-size="17" text-anchor="middle" fill="#5a3620">
+      <rect x="20" y="30" width="200" height="380" rx="14" fill="#ffe2c4" stroke="#5a3620" stroke-width="2"/>
+      <text x="120" y="62" font-weight="bold" font-size="20">web app</text>
+      <text x="120" y="86">1 000 000 телефона</text>
+      <rect x="40" y="110" width="160" height="70" rx="8" fill="#fffaf1" stroke="#c9a27e" stroke-width="2"/>
+      <text x="120" y="152">хора в София</text>
+      <rect x="40" y="210" width="160" height="70" rx="8" fill="#fffaf1" stroke="#c9a27e" stroke-width="2"/>
+      <text x="120" y="252">хора във Варна</text>
+      <rect x="40" y="310" width="160" height="70" rx="8" fill="#fffaf1" stroke="#c9a27e" stroke-width="2"/>
+      <text x="120" y="352">хора в Пловдив</text>
+    </g>
+
+    <!-- proxy в градовете -->
+    <g font-size="17" text-anchor="middle" fill="#5a3620">
+      <rect x="300" y="110" width="190" height="70" rx="12" fill="#d9ecd0" stroke="#5a3620" stroke-width="2"/>
+      <text x="395" y="140" font-weight="bold">proxy</text><text x="395" y="164">близо до София</text>
+      <rect x="300" y="210" width="190" height="70" rx="12" fill="#d9ecd0" stroke="#5a3620" stroke-width="2"/>
+      <text x="395" y="240" font-weight="bold">proxy</text><text x="395" y="264">близо до Варна</text>
+      <rect x="300" y="310" width="190" height="70" rx="12" fill="#d9ecd0" stroke="#5a3620" stroke-width="2"/>
+      <text x="395" y="340" font-weight="bold">proxy</text><text x="395" y="364">близо до Пловдив</text>
+      <text x="395" y="96">копия във всеки град</text>
+    </g>
+
+    <!-- много web server -->
+    <g font-size="17" text-anchor="middle" fill="#5a3620">
+      <rect x="580" y="60" width="300" height="190" rx="14" fill="#d6e4f5" stroke="#5a3620" stroke-width="2"/>
+      <text x="730" y="90" font-weight="bold" font-size="20">много web server</text>
+      <g fill="#fffaf1" stroke="#5a3620" stroke-width="2">
+        <rect x="605" y="110" width="70" height="56" rx="6"/><rect x="695" y="110" width="70" height="56" rx="6"/><rect x="785" y="110" width="70" height="56" rx="6"/>
+      </g>
+      <text x="640" y="144">1</text><text x="730" y="144">2</text><text x="820" y="144">3</text>
+      <text x="730" y="200">всеки отговаря на част от хората</text>
+      <text x="730" y="226">ако един спре, другите работят</text>
+    </g>
+
+    <!-- database главна + копия -->
+    <g font-size="17" text-anchor="middle" fill="#5a3620">
+      <rect x="580" y="300" width="300" height="200" rx="14" fill="#eadcf5" stroke="#5a3620" stroke-width="2" stroke-dasharray="8 6"/>
+      <text x="730" y="330" font-weight="bold" font-size="20">database</text>
+      <text x="730" y="354">само ако има общи данни</text>
+      <rect x="605" y="372" width="250" height="44" rx="8" fill="#fffaf1" stroke="#5a3620" stroke-width="2"/>
+      <text x="730" y="400">главната: приема новите данни</text>
+      <rect x="605" y="430" width="118" height="50" rx="8" fill="#fffaf1" stroke="#5a3620" stroke-width="2"/>
+      <text x="664" y="461">копие</text>
+      <rect x="737" y="430" width="118" height="50" rx="8" fill="#fffaf1" stroke="#5a3620" stroke-width="2"/>
+      <text x="796" y="461">копие</text>
+    </g>
+
+    <!-- стрелки -->
+    <g stroke="#5a3620" stroke-width="3">
+      <line x1="202" y1="145" x2="296" y2="145" marker-end="url(#a3)"/>
+      <line x1="202" y1="245" x2="296" y2="245" marker-end="url(#a3)"/>
+      <line x1="202" y1="345" x2="296" y2="345" marker-end="url(#a3)"/>
+      <line x1="492" y1="145" x2="576" y2="140" marker-end="url(#a3)"/>
+      <line x1="492" y1="245" x2="576" y2="190" marker-end="url(#a3)"/>
+      <line x1="492" y1="345" x2="576" y2="230" marker-end="url(#a3)"/>
+      <line x1="730" y1="252" x2="730" y2="296" stroke-dasharray="6 5" marker-end="url(#a3)"/>
+    </g>
+
+    <text x="20" y="450" font-size="17" fill="#5a3620">Всеки получава копие отблизо,</text>
+    <text x="20" y="476" font-size="17" fill="#5a3620">затова приложението се отваря бързо.</text>
+  </svg>
+  </div>
+</main>
+</body>
+</html>
