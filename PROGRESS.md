@@ -19,7 +19,7 @@
 
 Моето приложение: https://github.com/ViktorBarzin/kurs-test-20261221-app
 
-Адрес на живо:
+Адрес на живо: https://viktorbarzin.github.io/kurs-test-20261221-app/
 
 ## Молби за помощ
 
